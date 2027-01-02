@@ -12,16 +12,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
-                "homepage": "https://hanlp.hankcs.com/en/",
+                "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+                "homepage": "https://hanlp.hankcs.com/",
                 "id": 24976755,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-07T02:12:30Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-28T01:07:42Z",
+                "open_issues": 19,
                 "owner": "hankcs",
                 "repo": "HanLP",
-                "stars": 36549,
+                "stars": 36563,
                 "topics": [
                   "dependency-parser",
                   "hanlp",
@@ -48,10 +48,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2020-01-19T02:39:05Z",
-                "open_issues": 45,
+                "open_issues": 47,
                 "owner": "isnowfy",
                 "repo": "snownlp",
-                "stars": 6641,
+                "stars": 6645,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -72,7 +72,7 @@
                 "open_issues": 75,
                 "owner": "HIT-SCIR",
                 "repo": "ltp",
-                "stars": 5268,
+                "stars": 5272,
                 "topics": [
                   "chinese-nlp",
                   "machine-learning",
@@ -98,7 +98,7 @@
                 "open_issues": 158,
                 "owner": "baidu",
                 "repo": "lac",
-                "stars": 3990,
+                "stars": 3988,
                 "topics": [
                   "chinese-nlp",
                   "chinese-word-segmentation",
@@ -125,10 +125,10 @@
                 "language": "HTML",
                 "license": null,
                 "last_commit": "2026-07-30T02:38:33Z",
-                "open_issues": 146,
+                "open_issues": 148,
                 "owner": "NLPIR-team",
                 "repo": "NLPIR",
-                "stars": 3476,
+                "stars": 3478,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -149,7 +149,7 @@
                 "open_issues": 16,
                 "owner": "ownthink",
                 "repo": "Jiagu",
-                "stars": 3423,
+                "stars": 3421,
                 "topics": [
                   "chinese-word-segmentation",
                   "cws",
@@ -205,7 +205,7 @@
                 "open_issues": 43,
                 "owner": "FudanNLP",
                 "repo": "fnlp",
-                "stars": 2677,
+                "stars": 2678,
                 "topics": [
                   "fnlp",
                   "fudannlp",
@@ -252,7 +252,7 @@
                 "open_issues": 43,
                 "owner": "rockingdingo",
                 "repo": "deepnlp",
-                "stars": 1357,
+                "stars": 1356,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -273,7 +273,7 @@
                 "open_issues": 9,
                 "owner": "SeanLee97",
                 "repo": "xmnlp",
-                "stars": 1297,
+                "stars": 1294,
                 "topics": [
                   "lexical-analysis",
                   "ner",
@@ -306,7 +306,7 @@
                 "open_issues": 6,
                 "owner": "smilelight",
                 "repo": "lightNLP",
-                "stars": 830,
+                "stars": 829,
                 "topics": [
                   "cbow",
                   "chinese",
@@ -348,7 +348,7 @@
                 "open_issues": 21,
                 "owner": "smoothnlp",
                 "repo": "SmoothNLP",
-                "stars": 622,
+                "stars": 621,
                 "topics": [
                   "depedency-parsing",
                   "nlp",
@@ -376,7 +376,7 @@
                 "open_issues": 67,
                 "owner": "synyi",
                 "repo": "poplar",
-                "stars": 531,
+                "stars": 528,
                 "topics": [
                   "annotation",
                   "nlp",
@@ -447,10 +447,10 @@
                 "language": "Python",
                 "license": "LGPL-2.1",
                 "last_commit": "2025-11-01T12:01:39Z",
-                "open_issues": 462,
+                "open_issues": 490,
                 "owner": "piskvorky",
                 "repo": "gensim",
-                "stars": 16521,
+                "stars": 16525,
                 "topics": [
                   "data-mining",
                   "data-science",
@@ -483,11 +483,11 @@
                 "id": 11008076,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T03:25:11Z",
-                "open_issues": 197,
+                "last_commit": "2027-01-02T02:59:28Z",
+                "open_issues": 182,
                 "owner": "stanfordnlp",
                 "repo": "CoreNLP",
-                "stars": 10130,
+                "stars": 10135,
                 "topics": [
                   "named-entity-recognition",
                   "natural-language-processing",
@@ -510,11 +510,11 @@
                 "id": 104854615,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T17:02:29Z",
-                "open_issues": 104,
+                "last_commit": "2027-01-01T19:57:36Z",
+                "open_issues": 116,
                 "owner": "stanfordnlp",
                 "repo": "stanza",
-                "stars": 7926,
+                "stars": 7961,
                 "topics": [
                   "artificial-intelligence",
                   "corenlp",
@@ -546,7 +546,7 @@
                 "open_issues": 28,
                 "owner": "BrikerMan",
                 "repo": "Kashgari",
-                "stars": 2375,
+                "stars": 2374,
                 "topics": [
                   "bert",
                   "bert-model",
@@ -578,7 +578,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2023-09-22T23:38:28Z",
-                "open_issues": 37,
+                "open_issues": 41,
                 "owner": "chartbeat-labs",
                 "repo": "textacy",
                 "stars": 2239,
@@ -611,10 +611,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2024-08-21T09:23:45Z",
-                "open_issues": 710,
+                "open_issues": 723,
                 "owner": "fxsjy",
                 "repo": "jieba",
-                "stars": 35266,
+                "stars": 35281,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -635,7 +635,7 @@
                 "open_issues": 136,
                 "owner": "lancopku",
                 "repo": "pkuseg-python",
-                "stars": 6709,
+                "stars": 6707,
                 "topics": [
                   "chinese-word-segmentation"
                 ]
@@ -680,11 +680,11 @@
                 "id": 95233790,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T19:17:55Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-23T08:42:46Z",
+                "open_issues": 11,
                 "owner": "go-ego",
                 "repo": "gse",
-                "stars": 2847,
+                "stars": 2856,
                 "topics": [
                   "chinese",
                   "english",
@@ -861,10 +861,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2023-09-28T05:55:11Z",
-                "open_issues": 46,
+                "open_issues": 45,
                 "owner": "brightmart",
                 "repo": "text_classification",
-                "stars": 7940,
+                "stars": 7942,
                 "topics": [
                   "attention-mechanism",
                   "classification",
@@ -896,10 +896,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-13T01:53:34Z",
-                "open_issues": 21,
+                "open_issues": 22,
                 "owner": "snorkel-team",
                 "repo": "snorkel",
-                "stars": 6032,
+                "stars": 6038,
                 "topics": [
                   "ai",
                   "data-augmentation",
@@ -928,10 +928,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2024-01-10T11:52:49Z",
-                "open_issues": 19,
+                "open_issues": 20,
                 "owner": "thunlp",
                 "repo": "OpenNRE",
-                "stars": 4464,
+                "stars": 4462,
                 "topics": [
                   "relation-extraction"
                 ]
@@ -951,7 +951,7 @@
                 "language": "Haskell",
                 "license": "NOASSERTION",
                 "last_commit": "2026-03-15T21:59:35Z",
-                "open_issues": 140,
+                "open_issues": 143,
                 "owner": "meta",
                 "repo": "duckling",
                 "stars": 4331,
@@ -975,7 +975,7 @@
                 "open_issues": 10,
                 "owner": "letiantian",
                 "repo": "TextRank4ZH",
-                "stars": 3384,
+                "stars": 3385,
                 "topics": [
                   "keyword-extraction",
                   "pagerank",
@@ -998,11 +998,11 @@
                 "id": 18347668,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2025-09-28T14:46:03Z",
-                "open_issues": 19,
+                "last_commit": "2026-12-17T13:20:40Z",
+                "open_issues": 21,
                 "owner": "mit-nlp",
                 "repo": "MITIE",
-                "stars": 2960,
+                "stars": 2959,
                 "topics": [
                   "c-plus-plus",
                   "information-extraction",
@@ -1030,7 +1030,7 @@
                 "open_issues": 28,
                 "owner": "baidu",
                 "repo": "Familia",
-                "stars": 2644,
+                "stars": 2648,
                 "topics": [
                   "lda",
                   "nlp",
@@ -1058,7 +1058,7 @@
                 "open_issues": 120,
                 "owner": "crownpku",
                 "repo": "Information-Extraction-Chinese",
-                "stars": 2263,
+                "stars": 2265,
                 "topics": [
                   "chinese-nlp",
                   "information-extraction",
@@ -1127,7 +1127,7 @@
                 "open_issues": 3,
                 "owner": "ProHiryu",
                 "repo": "bert-chinese-ner",
-                "stars": 972,
+                "stars": 973,
                 "topics": [
                   "bert",
                   "chinese",
@@ -1178,11 +1178,11 @@
                 "id": 70908208,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-07-24T07:39:04Z",
-                "open_issues": 161,
+                "last_commit": "2026-12-13T19:38:21Z",
+                "open_issues": 164,
                 "owner": "RasaHQ",
                 "repo": "rasa",
-                "stars": 21407,
+                "stars": 21428,
                 "topics": [
                   "bot",
                   "bot-framework",
@@ -1220,11 +1220,11 @@
                 "id": 24561828,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T19:02:41Z",
-                "open_issues": 77,
+                "last_commit": "2026-12-15T11:00:19Z",
+                "open_issues": 83,
                 "owner": "gunthercox",
                 "repo": "ChatterBot",
-                "stars": 14525,
+                "stars": 14535,
                 "topics": [
                   "bot",
                   "chatbot",
@@ -1250,10 +1250,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2024-08-08T07:55:05Z",
-                "open_issues": 77,
+                "open_issues": 78,
                 "owner": "liuhuanyong",
                 "repo": "QASystemOnMedicalKG",
-                "stars": 7415,
+                "stars": 7426,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -1274,7 +1274,7 @@
                 "open_issues": 57,
                 "owner": "deeppavlov",
                 "repo": "DeepPavlov",
-                "stars": 6996,
+                "stars": 7007,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1316,7 +1316,7 @@
                 "open_issues": 68,
                 "owner": "snipsco",
                 "repo": "snips-nlu",
-                "stars": 3971,
+                "stars": 3975,
                 "topics": [
                   "bot",
                   "chatbot",
@@ -1354,7 +1354,7 @@
                 "open_issues": 71,
                 "owner": "yangjianxin1",
                 "repo": "GPT2-chitchat",
-                "stars": 2996,
+                "stars": 2994,
                 "topics": [
                   "chichat",
                   "dialogpt",
@@ -1384,7 +1384,7 @@
                 "open_issues": 72,
                 "owner": "baidu",
                 "repo": "AnyQ",
-                "stars": 2570,
+                "stars": 2569,
                 "topics": [
                   "dialogue",
                   "dialogue-systems",
@@ -1415,7 +1415,7 @@
                 "open_issues": 0,
                 "owner": "RasaHQ",
                 "repo": "rasa_core",
-                "stars": 2339,
+                "stars": 2338,
                 "topics": [
                   "bot",
                   "bot-framework",
@@ -1450,7 +1450,7 @@
                 "open_issues": 27,
                 "owner": "thu-coai",
                 "repo": "CDial-GPT",
-                "stars": 1979,
+                "stars": 1985,
                 "topics": [
                   "dialogue",
                   "gpt",
@@ -1478,7 +1478,7 @@
                 "open_issues": 10,
                 "owner": "ysc",
                 "repo": "QuestionAnsweringSystem",
-                "stars": 1947,
+                "stars": 1944,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -1499,7 +1499,7 @@
                 "open_issues": 25,
                 "owner": "baidu",
                 "repo": "DuReader",
-                "stars": 1181,
+                "stars": 1180,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -1520,7 +1520,7 @@
                 "open_issues": 18,
                 "owner": "Yinzo",
                 "repo": "SmartQQBot",
-                "stars": 992,
+                "stars": 990,
                 "topics": [
                   "python"
                 ]
@@ -1543,7 +1543,7 @@
                 "open_issues": 1,
                 "owner": "zake7749",
                 "repo": "Chatbot",
-                "stars": 906,
+                "stars": 905,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:07:51.800Z"
@@ -1608,7 +1608,7 @@
                 "open_issues": 18,
                 "owner": "shuaihuaiyi",
                 "repo": "QA",
-                "stars": 557,
+                "stars": 556,
                 "topics": [
                   "lstm",
                   "nlp"
@@ -1708,7 +1708,7 @@
                 "open_issues": 198,
                 "owner": "OFA-Sys",
                 "repo": "Chinese-CLIP",
-                "stars": 6066,
+                "stars": 6075,
                 "topics": [
                   "chinese",
                   "clip",
@@ -1753,10 +1753,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-06-17T01:56:08Z",
-            "open_issues": 140,
+            "open_issues": 145,
             "owner": "chinese-poetry",
             "repo": "chinese-poetry",
-            "stars": 54646,
+            "stars": 55014,
             "topics": [
               "chinese",
               "chinese-poetry",
@@ -1784,7 +1784,7 @@
             "open_issues": 61,
             "owner": "Embedding",
             "repo": "Chinese-Word-Vectors",
-            "stars": 12254,
+            "stars": 12251,
             "topics": [
               "chinese",
               "chinese-word-segmentation",
@@ -1812,7 +1812,7 @@
             "open_issues": 39,
             "owner": "pwxcoo",
             "repo": "chinese-xinhua",
-            "stars": 11810,
+            "stars": 11855,
             "topics": [
               "chinese",
               "chinese-characters",
@@ -1846,7 +1846,7 @@
             "open_issues": 0,
             "owner": "ymcui",
             "repo": "Chinese-BERT-wwm",
-            "stars": 10231,
+            "stars": 10224,
             "topics": [
               "bert",
               "bert-wwm",
@@ -1878,7 +1878,7 @@
             "open_issues": 23,
             "owner": "brightmart",
             "repo": "nlp_chinese_corpus",
-            "stars": 9940,
+            "stars": 9950,
             "topics": [
               "bert",
               "chinese",
@@ -1915,7 +1915,7 @@
             "open_issues": 108,
             "owner": "Morizeyao",
             "repo": "GPT2-Chinese",
-            "stars": 7594,
+            "stars": 7589,
             "topics": [
               "chinese",
               "gpt-2",
@@ -1942,7 +1942,7 @@
             "open_issues": 25,
             "owner": "SophonPlus",
             "repo": "ChineseNlpCorpus",
-            "stars": 6624,
+            "stars": 6632,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -1963,7 +1963,7 @@
             "open_issues": 27,
             "owner": "ownthink",
             "repo": "KnowledgeGraphData",
-            "stars": 5227,
+            "stars": 5236,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -1984,7 +1984,7 @@
             "open_issues": 32,
             "owner": "chatopera",
             "repo": "Synonyms",
-            "stars": 5107,
+            "stars": 5112,
             "topics": [
               "ai",
               "chatbot",
@@ -2010,7 +2010,7 @@
             "open_issues": 63,
             "owner": "qq547276542",
             "repo": "Agriculture_KnowledgeGraph",
-            "stars": 4408,
+            "stars": 4417,
             "topics": [
               "knowledge-graph",
               "named-entity-recognition",
@@ -2036,7 +2036,7 @@
             "open_issues": 7,
             "owner": "wainshine",
             "repo": "Chinese-Names-Corpus",
-            "stars": 4358,
+            "stars": 4354,
             "topics": [
               "corpus",
               "dataset",
@@ -2063,7 +2063,7 @@
             "open_issues": 2,
             "owner": "codemayq",
             "repo": "chinese-chatbot-corpus",
-            "stars": 4216,
+            "stars": 4218,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2084,7 +2084,7 @@
             "open_issues": 137,
             "owner": "dbiir",
             "repo": "UER-py",
-            "stars": 3118,
+            "stars": 3112,
             "topics": [
               "albert",
               "bart",
@@ -2126,7 +2126,7 @@
             "open_issues": 13,
             "owner": "observerss",
             "repo": "textfilter",
-            "stars": 2107,
+            "stars": 2106,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2174,7 +2174,7 @@
             "open_issues": 22,
             "owner": "ChineseGLUE",
             "repo": "ChineseGLUE",
-            "stars": 1784,
+            "stars": 1785,
             "topics": [
               "albert",
               "bert",
@@ -2231,7 +2231,7 @@
             "open_issues": 10,
             "owner": "chatopera",
             "repo": "insuranceqa-corpus-zh",
-            "stars": 1072,
+            "stars": 1073,
             "topics": [
               "chatbot",
               "corpus",
@@ -2263,7 +2263,7 @@
             "open_issues": 4,
             "owner": "thunlp",
             "repo": "OpenCLaP",
-            "stars": 980,
+            "stars": 978,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2284,7 +2284,7 @@
             "open_issues": 14,
             "owner": "cnschema",
             "repo": "cnSchema",
-            "stars": 837,
+            "stars": 838,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2305,7 +2305,7 @@
             "open_issues": 2,
             "owner": "kfcd",
             "repo": "chaizi",
-            "stars": 831,
+            "stars": 830,
             "topics": [
               "chinese",
               "chinese-characters",
@@ -2448,7 +2448,7 @@
             "open_issues": 7,
             "owner": "lancopku",
             "repo": "Chinese-Literature-NER-RE-Dataset",
-            "stars": 425,
+            "stars": 424,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2565,7 +2565,7 @@
             "open_issues": 0,
             "owner": "zhangyics",
             "repo": "Chinese-abbreviation-dataset",
-            "stars": 199,
+            "stars": 198,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2607,7 +2607,7 @@
             "open_issues": 0,
             "owner": "ymcui",
             "repo": "Chinese-Cloze-RC",
-            "stars": 173,
+            "stars": 172,
             "topics": [
               "reading-comprehension"
             ]
@@ -2657,7 +2657,7 @@
             "open_issues": 69,
             "owner": "exacity",
             "repo": "deeplearningbook-chinese",
-            "stars": 38126,
+            "stars": 38239,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2678,7 +2678,7 @@
             "open_issues": 2,
             "owner": "jacobeisenstein",
             "repo": "gt-nlp-class",
-            "stars": 5085,
+            "stars": 5087,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:51.800Z"
@@ -2699,7 +2699,7 @@
             "open_issues": 0,
             "owner": "Kyubyong",
             "repo": "nlp_tasks",
-            "stars": 3011,
+            "stars": 3012,
             "topics": [
               "language",
               "natural-language-processing",
@@ -2745,7 +2745,7 @@
             "open_issues": 8,
             "owner": "Roshanson",
             "repo": "TextInfoExp",
-            "stars": 1730,
+            "stars": 1727,
             "topics": [
               "nlp",
               "python"
@@ -2758,7 +2758,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:35:54.115Z",
+    "last_updated": "2027-01-02T03:45:00.392Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Chinese NLP 中文自然语言处理相关资料",
@@ -2767,10 +2767,10 @@
       "language": null,
       "license": "Apache-2.0",
       "last_commit": "2023-07-27T02:54:52Z",
-      "open_issues": 11,
+      "open_issues": 13,
       "owner": "crownpku",
       "repo": "Awesome-Chinese-NLP",
-      "stars": 7921,
+      "stars": 7916,
       "topics": [
         "chinese-nlp",
         "nlp"

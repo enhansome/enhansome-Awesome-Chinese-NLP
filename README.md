@@ -36,33 +36,33 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 ### Toolkits 综合NLP工具包
 
-* [HanLP](https://github.com/hankcs/HanLP) ⭐ 36,549 | 🐛 11 | 🌐 Python | 📅 2026-11-07 (Java)
+* [HanLP](https://github.com/hankcs/HanLP) ⭐ 36,563 | 🐛 19 | 🌐 Python | 📅 2026-12-28 (Java)
 
-* [SnowNLP](https://github.com/isnowfy/snownlp) ⭐ 6,641 | 🐛 45 | 🌐 Python | 📅 2020-01-19 (Python) Python library for processing Chinese text
+* [SnowNLP](https://github.com/isnowfy/snownlp) ⭐ 6,645 | 🐛 47 | 🌐 Python | 📅 2020-01-19 (Python) Python library for processing Chinese text
 
-* [LTP 语言技术平台](https://github.com/HIT-SCIR/ltp) ⭐ 5,268 | 🐛 75 | 🌐 Python | 📅 2026-03-11 by 哈工大 (C++)  [pylyp](https://github.com/HIT-SCIR/pyltp) ⭐ 1,538 | 🐛 15 | 🌐 C++ | 📅 2022-07-24 LTP的python封装
+* [LTP 语言技术平台](https://github.com/HIT-SCIR/ltp) ⭐ 5,272 | 🐛 75 | 🌐 Python | 📅 2026-03-11 by 哈工大 (C++)  [pylyp](https://github.com/HIT-SCIR/pyltp) ⭐ 1,535 | 🐛 15 | 🌐 C++ | 📅 2022-07-24 LTP的python封装
 
-* [BaiduLac](https://github.com/baidu/lac) ⭐ 3,990 | 🐛 158 | 🌐 C++ | 📅 2021-05-25 by 百度 Baidu's open-source lexical analysis tool for Chinese, including word segmentation, part-of-speech tagging & named entity recognition.
+* [BaiduLac](https://github.com/baidu/lac) ⭐ 3,988 | 🐛 158 | 🌐 C++ | 📅 2021-05-25 by 百度 Baidu's open-source lexical analysis tool for Chinese, including word segmentation, part-of-speech tagging & named entity recognition.
 
-* [NLPIR](https://github.com/NLPIR-team/NLPIR) ⭐ 3,476 | 🐛 146 | 🌐 HTML | 📅 2026-07-30 by 中科院 (Java)
+* [NLPIR](https://github.com/NLPIR-team/NLPIR) ⭐ 3,478 | 🐛 148 | 🌐 HTML | 📅 2026-07-30 by 中科院 (Java)
 
-* [Jiagu](https://github.com/ownthink/Jiagu) ⭐ 3,423 | 🐛 16 | 🌐 Python | 📅 2022-05-07 (Python) Jiagu以BiLSTM等模型为基础，使用大规模语料训练而成。将提供中文分词、词性标注、命名实体识别、情感分析、知识图谱关系抽取、关键词抽取、文本摘要、新词发现等常用自然语言处理功能。
+* [Jiagu](https://github.com/ownthink/Jiagu) ⭐ 3,421 | 🐛 16 | 🌐 Python | 📅 2022-05-07 (Python) Jiagu以BiLSTM等模型为基础，使用大规模语料训练而成。将提供中文分词、词性标注、命名实体识别、情感分析、知识图谱关系抽取、关键词抽取、文本摘要、新词发现等常用自然语言处理功能。
 
 * [FastNLP](https://github.com/fastnlp/fastNLP) ⭐ 3,136 | 🐛 72 | 🌐 Python | 📅 2023-06-05 (Python) 一款轻量级的 NLP 处理套件。
 
-* [FudanNLP](https://github.com/FudanNLP/fnlp) ⭐ 2,677 | 🐛 43 | 🌐 Java | 📅 2023-11-17 by 复旦 (Java)
+* [FudanNLP](https://github.com/FudanNLP/fnlp) ⭐ 2,678 | 🐛 43 | 🌐 Java | 📅 2023-11-17 by 复旦 (Java)
 
 * [FoolNLTK](https://github.com/rockyzhengwu/FoolNLTK) ⭐ 1,677 | 🐛 14 | 🌐 Python | 📅 2020-02-17 (Python & Java) A Chinese Nature Language Toolkit
 
-* [DeepNLP](https://github.com/rockingdingo/deepnlp) ⭐ 1,357 | 🐛 43 | 🌐 Python | 📅 2024-10-11 (Python) Deep Learning NLP Pipeline implemented on Tensorflow with pretrained Chinese models.
+* [DeepNLP](https://github.com/rockingdingo/deepnlp) ⭐ 1,356 | 🐛 43 | 🌐 Python | 📅 2024-10-11 (Python) Deep Learning NLP Pipeline implemented on Tensorflow with pretrained Chinese models.
 
-* [小明NLP](https://github.com/SeanLee97/xmnlp) ⭐ 1,297 | 🐛 9 | 🌐 Python | 📅 2022-11-12 (Python) 轻量级中文自然语言处理工具
+* [小明NLP](https://github.com/SeanLee97/xmnlp) ⭐ 1,294 | 🐛 9 | 🌐 Python | 📅 2022-11-12 (Python) 轻量级中文自然语言处理工具
 
-* [lightNLP](https://github.com/smilelight/lightNLP) ⭐ 830 | 🐛 6 | 🌐 Python | 📅 2020-12-14 (Python) 基于Pytorch和torchtext的自然语言处理深度学习框架
+* [lightNLP](https://github.com/smilelight/lightNLP) ⭐ 829 | 🐛 6 | 🌐 Python | 📅 2020-12-14 (Python) 基于Pytorch和torchtext的自然语言处理深度学习框架
 
 * [SmoothNLP](https://github.com/smoothnlp/SmoothNLP) ⚠️ Archived (Python & Java) 专注于可解释的NLP技术
 
-* [Poplar](https://github.com/synyi/poplar) ⭐ 531 | 🐛 67 | 🌐 TypeScript | 📅 2022-12-11 (Typescript) A web-based annotation tool for natural language processing (NLP)
+* [Poplar](https://github.com/synyi/poplar) ⭐ 528 | 🐛 67 | 🌐 TypeScript | 📅 2022-12-11 (Typescript) A web-based annotation tool for natural language processing (NLP)
 
 * [chinese\_nlp](https://github.com/taozhijiang/chinese_nlp) ⭐ 161 | 🐛 1 | 🌐 C++ | 📅 2016-04-29 (C++ & Python) Chinese Natural Language Processing tools and examples
 
@@ -74,15 +74,15 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 ### Popular NLP Toolkits for English/Multi-Language 常用的英文或支持多语言的NLP工具包
 
-* [gensim](https://github.com/RaRe-Technologies/gensim) ⭐ 16,521 | 🐛 462 | 🌐 Python | 📅 2025-11-01 (Python) Gensim is a Python library for topic modelling, document indexing and similarity retrieval with large corpora.
+* [gensim](https://github.com/RaRe-Technologies/gensim) ⭐ 16,525 | 🐛 490 | 🌐 Python | 📅 2025-11-01 (Python) Gensim is a Python library for topic modelling, document indexing and similarity retrieval with large corpora.
 
-* [CoreNLP](https://github.com/stanfordnlp/CoreNLP) ⭐ 10,130 | 🐛 197 | 🌐 Java | 📅 2026-11-29 by Stanford (Java) A Java suite of core NLP tools.
+* [CoreNLP](https://github.com/stanfordnlp/CoreNLP) ⭐ 10,135 | 🐛 182 | 🌐 Java | 📅 2027-01-02 by Stanford (Java) A Java suite of core NLP tools.
 
-* [Stanza](https://github.com/stanfordnlp/stanza) ⭐ 7,926 | 🐛 104 | 🌐 Python | 📅 2026-12-02 by Stanford (Python) A Python NLP Library for Many Human Languages
+* [Stanza](https://github.com/stanfordnlp/stanza) ⭐ 7,961 | 🐛 116 | 🌐 Python | 📅 2027-01-01 by Stanford (Python) A Python NLP Library for Many Human Languages
 
-* [Kashgari](https://github.com/BrikerMan/Kashgari) ⭐ 2,375 | 🐛 28 | 🌐 Python | 📅 2024-09-03 - Simple and powerful NLP framework, build your state-of-art model in 5 minutes for named entity recognition (NER), part-of-speech tagging (PoS) and text classification tasks. Includes BERT and word2vec embedding.
+* [Kashgari](https://github.com/BrikerMan/Kashgari) ⭐ 2,374 | 🐛 28 | 🌐 Python | 📅 2024-09-03 - Simple and powerful NLP framework, build your state-of-art model in 5 minutes for named entity recognition (NER), part-of-speech tagging (PoS) and text classification tasks. Includes BERT and word2vec embedding.
 
-* [textacy](https://github.com/chartbeat-labs/textacy) ⭐ 2,239 | 🐛 37 | 🌐 Python | 📅 2023-09-22 (Python) NLP, before and after spaCy
+* [textacy](https://github.com/chartbeat-labs/textacy) ⭐ 2,239 | 🐛 41 | 🌐 Python | 📅 2023-09-22 (Python) NLP, before and after spaCy
 
 * [NLTK](http://www.nltk.org/) (Python) Natural Language Toolkit
 
@@ -92,13 +92,13 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 ### Chinese Word Segment 中文分词
 
-* [Jieba 结巴中文分词](https://github.com/fxsjy/jieba) ⭐ 35,266 | 🐛 710 | 🌐 Python | 📅 2024-08-21 (Python及大量其它编程语言衍生) 做最好的 Python 中文分词组件
+* [Jieba 结巴中文分词](https://github.com/fxsjy/jieba) ⭐ 35,281 | 🐛 723 | 🌐 Python | 📅 2024-08-21 (Python及大量其它编程语言衍生) 做最好的 Python 中文分词组件
 
-* [北大中文分词工具](https://github.com/lancopku/pkuseg-python) ⭐ 6,709 | 🐛 136 | 🌐 Python | 📅 2022-11-05 (Python) 高准确度中文分词工具，简单易用，跟现有开源工具相比大幅提高了分词的准确率。
+* [北大中文分词工具](https://github.com/lancopku/pkuseg-python) ⭐ 6,707 | 🐛 136 | 🌐 Python | 📅 2022-11-05 (Python) 高准确度中文分词工具，简单易用，跟现有开源工具相比大幅提高了分词的准确率。
 
 * [Ansj中文分词](https://github.com/NLPchina/ansj_seg) ⭐ 6,493 | 🐛 54 | 🌐 Java | 📅 2023-11-19 (java) 基于n-Gram+CRF+HMM的中文分词的java实现
 
-* [Go语言高性能分词](https://github.com/go-ego/gse) ⭐ 2,847 | 🐛 12 | 🌐 Go | 📅 2026-11-28 (Go) Go efficient text segmentation; support english, chinese, japanese and other.
+* [Go语言高性能分词](https://github.com/go-ego/gse) ⭐ 2,856 | 🐛 11 | 🌐 Go | 📅 2026-12-23 (Go) Go efficient text segmentation; support english, chinese, japanese and other.
 
 * [kcws 深度学习中文分词](https://github.com/koth/kcws) ⭐ 2,067 | 🐛 44 | 🌐 C++ | 📅 2018-05-18 (Python) BiLSTM+CRF与IDCNN+CRF
 
@@ -114,57 +114,57 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 ### Information Extraction 信息提取
 
-* [Text Classification](https://github.com/brightmart/text_classification) ⭐ 7,940 | 🐛 46 | 🌐 Python | 📅 2023-09-28 All kinds of text classificaiton models and more with deep learning. 用知乎问答语聊作为测试数据。
+* [Text Classification](https://github.com/brightmart/text_classification) ⭐ 7,942 | 🐛 45 | 🌐 Python | 📅 2023-09-28 All kinds of text classificaiton models and more with deep learning. 用知乎问答语聊作为测试数据。
 
-* [Snorkel](https://github.com/HazyResearch/snorkel) ⭐ 6,032 | 🐛 21 | 🌐 Python | 📅 2026-10-13 A training data creation and management system focused on information extraction
+* [Snorkel](https://github.com/HazyResearch/snorkel) ⭐ 6,038 | 🐛 22 | 🌐 Python | 📅 2026-10-13 A training data creation and management system focused on information extraction
 
-* [Neural Relation Extraction implemented with LSTM in TensorFlow](https://github.com/thunlp/TensorFlow-NRE) ⭐ 4,464 | 🐛 19 | 🌐 Python | 📅 2024-01-10
+* [Neural Relation Extraction implemented with LSTM in TensorFlow](https://github.com/thunlp/TensorFlow-NRE) ⭐ 4,462 | 🐛 20 | 🌐 Python | 📅 2024-01-10
 
-* [Duckling](https://github.com/facebookincubator/duckling) ⭐ 4,331 | 🐛 140 | 🌐 Haskell | 📅 2026-03-15 (Haskell) Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings.
+* [Duckling](https://github.com/facebookincubator/duckling) ⭐ 4,331 | 🐛 143 | 🌐 Haskell | 📅 2026-03-15 (Haskell) Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings.
 
-* [TextRank4ZH](https://github.com/letiantian/TextRank4ZH) ⭐ 3,384 | 🐛 10 | 🌐 Python | 📅 2025-05-07 从中文文本中自动提取关键词和摘要
+* [TextRank4ZH](https://github.com/letiantian/TextRank4ZH) ⭐ 3,385 | 🐛 10 | 🌐 Python | 📅 2025-05-07 从中文文本中自动提取关键词和摘要
 
-* [MITIE](https://github.com/mit-nlp/MITIE) ⭐ 2,960 | 🐛 19 | 🌐 C++ | 📅 2025-09-28 (C++) library and tools for information extraction
+* [MITIE](https://github.com/mit-nlp/MITIE) ⭐ 2,959 | 🐛 21 | 🌐 C++ | 📅 2026-12-17 (C++) library and tools for information extraction
 
-* [Familia](https://github.com/baidu/Familia) ⭐ 2,644 | 🐛 28 | 🌐 C++ | 📅 2021-07-01 百度出品的 A Toolkit for Industrial Topic Modeling
+* [Familia](https://github.com/baidu/Familia) ⭐ 2,648 | 🐛 28 | 🌐 C++ | 📅 2021-07-01 百度出品的 A Toolkit for Industrial Topic Modeling
 
-* [Information-Extraction-Chinese](https://github.com/crownpku/Information-Extraction-Chinese) ⭐ 2,263 | 🐛 120 | 🌐 Python | 📅 2024-02-01 Chinese Named Entity Recognition with IDCNN/biLSTM+CRF, and Relation Extraction with biGRU+2ATT 中文实体识别与关系提取
+* [Information-Extraction-Chinese](https://github.com/crownpku/Information-Extraction-Chinese) ⭐ 2,265 | 🐛 120 | 🌐 Python | 📅 2024-02-01 Chinese Named Entity Recognition with IDCNN/biLSTM+CRF, and Relation Extraction with biGRU+2ATT 中文实体识别与关系提取
 
 * [A neural network model for Chinese named entity recognition](https://github.com/zjy-ucas/ChineseNER) ⭐ 1,821 | 🐛 69 | 🌐 Python | 📅 2018-08-09
 
 * [ComplexEventExtraction](https://github.com/liuhuanyong/ComplexEventExtraction) ⭐ 1,231 | 🐛 4 | 🌐 Python | 📅 2018-12-15 中文复合事件的概念与显式模式，包括条件事件、因果事件、顺承事件、反转事件等事件抽取，并形成事理图谱。
 
-* [bert-chinese-ner](https://github.com/ProHiryu/bert-chinese-ner) ⭐ 972 | 🐛 3 | 🌐 Python | 📅 2020-02-26 使用预训练语言模型BERT做中文NER
+* [bert-chinese-ner](https://github.com/ProHiryu/bert-chinese-ner) ⭐ 973 | 🐛 3 | 🌐 Python | 📅 2020-02-26 使用预训练语言模型BERT做中文NER
 
 * [IEPY](https://github.com/machinalis/iepy) ⭐ 901 | 🐛 46 | 🌐 Python | 📅 2021-10-15 (Python)  IEPY is an open source tool for Information Extraction focused on Relation Extraction.
 
 ### QA & Chatbot 问答和聊天机器人
 
-* [Rasa NLU](https://github.com/RasaHQ/rasa_nlu) ⭐ 21,407 | 🐛 161 | 🌐 Python | 📅 2026-07-24 (Python) turn natural language into structured data, a Chinese fork at [Rasa NLU Chi](https://github.com/crownpku/Rasa_NLU_Chi) ⭐ 1,527 | 🐛 85 | 🌐 Python | 📅 2024-07-30
+* [Rasa NLU](https://github.com/RasaHQ/rasa_nlu) ⭐ 21,428 | 🐛 164 | 🌐 Python | 📅 2026-12-13 (Python) turn natural language into structured data, a Chinese fork at [Rasa NLU Chi](https://github.com/crownpku/Rasa_NLU_Chi) ⭐ 1,526 | 🐛 85 | 🌐 Python | 📅 2024-07-30
 
-* [Chatterbot](https://github.com/gunthercox/ChatterBot) ⭐ 14,525 | 🐛 77 | 🌐 Python | 📅 2026-11-27 (Python) ChatterBot is a machine learning, conversational dialog engine for creating chat bots.
+* [Chatterbot](https://github.com/gunthercox/ChatterBot) ⭐ 14,535 | 🐛 83 | 🌐 Python | 📅 2026-12-15 (Python) ChatterBot is a machine learning, conversational dialog engine for creating chat bots.
 
-* [QASystemOnMedicalKG](https://github.com/liuhuanyong/QASystemOnMedicalKG) ⭐ 7,415 | 🐛 77 | 🌐 Python | 📅 2024-08-08 (Python) 以疾病为中心的一定规模医药领域知识图谱，并以该知识图谱完成自动问答与分析服务。
+* [QASystemOnMedicalKG](https://github.com/liuhuanyong/QASystemOnMedicalKG) ⭐ 7,426 | 🐛 78 | 🌐 Python | 📅 2024-08-08 (Python) 以疾病为中心的一定规模医药领域知识图谱，并以该知识图谱完成自动问答与分析服务。
 
-* [DeepPavlov](https://github.com/deepmipt/DeepPavlov) ⭐ 6,996 | 🐛 57 | 🌐 Python | 📅 2025-08-06 (Python) An open source library for building end-to-end dialog systems and training chatbots.
+* [DeepPavlov](https://github.com/deepmipt/DeepPavlov) ⭐ 7,007 | 🐛 57 | 🌐 Python | 📅 2025-08-06 (Python) An open source library for building end-to-end dialog systems and training chatbots.
 
-* [Snips NLU](https://github.com/snipsco/snips-nlu) ⭐ 3,971 | 🐛 68 | 🌐 Python | 📅 2023-05-22 (Python) Snips NLU is a Python library that allows to parse sentences written in natural language and extracts structured information.
+* [Snips NLU](https://github.com/snipsco/snips-nlu) ⭐ 3,975 | 🐛 68 | 🌐 Python | 📅 2023-05-22 (Python) Snips NLU is a Python library that allows to parse sentences written in natural language and extracts structured information.
 
-* [GPT2-chitchat](https://github.com/yangjianxin1/GPT2-chitchat) ⭐ 2,996 | 🐛 71 | 🌐 Python | 📅 2023-10-30 (Python) 用于中文闲聊的GPT2模型
+* [GPT2-chitchat](https://github.com/yangjianxin1/GPT2-chitchat) ⭐ 2,994 | 🐛 71 | 🌐 Python | 📅 2023-10-30 (Python) 用于中文闲聊的GPT2模型
 
-* [AnyQ by Baidu](https://github.com/baidu/AnyQ) ⭐ 2,570 | 🐛 72 | 🌐 C++ | 📅 2020-11-28 主要包含面向FAQ集合的问答系统框架、文本语义匹配工具SimNet。
+* [AnyQ by Baidu](https://github.com/baidu/AnyQ) ⭐ 2,569 | 🐛 72 | 🌐 C++ | 📅 2020-11-28 主要包含面向FAQ集合的问答系统框架、文本语义匹配工具SimNet。
 
 * [Rasa Core](https://github.com/RasaHQ/rasa_core) ⚠️ Archived (Python) machine learning based dialogue engine for conversational software
 
-* [CDial-GPT](https://github.com/thu-coai/CDial-GPT) ⭐ 1,979 | 🐛 27 | 🌐 Python | 📅 2023-06-12 (Python) 提供了一个大规模中文对话数据集，并提供了在此数据集上的中文对话预训练模型（中文GPT模型）
+* [CDial-GPT](https://github.com/thu-coai/CDial-GPT) ⭐ 1,985 | 🐛 27 | 🌐 Python | 📅 2023-06-12 (Python) 提供了一个大规模中文对话数据集，并提供了在此数据集上的中文对话预训练模型（中文GPT模型）
 
-* [QuestionAnsweringSystem](https://github.com/ysc/QuestionAnsweringSystem) ⭐ 1,947 | 🐛 10 | 🌐 Java | 📅 2018-08-21 (Java) 一个Java实现的人机问答系统，能够自动分析问题并给出候选答案。
+* [QuestionAnsweringSystem](https://github.com/ysc/QuestionAnsweringSystem) ⭐ 1,944 | 🐛 10 | 🌐 Java | 📅 2018-08-21 (Java) 一个Java实现的人机问答系统，能够自动分析问题并给出候选答案。
 
-* [DuReader中文阅读理解Baseline代码](https://github.com/baidu/DuReader) ⭐ 1,181 | 🐛 25 | 🌐 Python | 📅 2022-05-26 (Python)
+* [DuReader中文阅读理解Baseline代码](https://github.com/baidu/DuReader) ⭐ 1,180 | 🐛 25 | 🌐 Python | 📅 2022-05-26 (Python)
 
 * [基于SmartQQ的自动机器人框架](https://github.com/Yinzo/SmartQQBot) ⚠️ Archived (Python)
 
-* [Chatbot](https://github.com/zake7749/Chatbot) ⭐ 906 | 🐛 1 | 🌐 Python | 📅 2024-10-18 (Python) 基於向量匹配的情境式聊天機器人
+* [Chatbot](https://github.com/zake7749/Chatbot) ⭐ 905 | 🐛 1 | 🌐 Python | 📅 2024-10-18 (Python) 基於向量匹配的情境式聊天機器人
 
 * [使用TensorFlow实现的Sequence to Sequence的聊天机器人模型](https://github.com/qhduan/Seq2Seq_Chatbot_QA) ⚠️ Archived (Python)
 
@@ -180,54 +180,54 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 ### Multi-Modal Representation & Retrieval 多模态表征与检索
 
-* [Chinese-CLIP](https://github.com/OFA-Sys/Chinese-CLIP) ⭐ 6,066 | 🐛 198 | 🌐 Jupyter Notebook | 📅 2026-03-31 (Python) Chinese-CLIP是中文多模态图文表征预训练模型。其基于OpenAI的CLIP模型结构，利用大规模中文原生图文语料完成预训练，目前开源了多个模型规模，同时公开了技术报告论文及检索demo
+* [Chinese-CLIP](https://github.com/OFA-Sys/Chinese-CLIP) ⭐ 6,075 | 🐛 198 | 🌐 Jupyter Notebook | 📅 2026-03-31 (Python) Chinese-CLIP是中文多模态图文表征预训练模型。其基于OpenAI的CLIP模型结构，利用大规模中文原生图文语料完成预训练，目前开源了多个模型规模，同时公开了技术报告论文及检索demo
 
 <br />
 <br />
 
 ## Corpus 中文语料
 
-* [最全中华古诗词数据库](https://github.com/chinese-poetry/chinese-poetry) ⭐ 54,646 | 🐛 140 | 🌐 JavaScript | 📅 2026-06-17 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。
+* [最全中华古诗词数据库](https://github.com/chinese-poetry/chinese-poetry) ⭐ 55,014 | 🐛 145 | 🌐 JavaScript | 📅 2026-06-17 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。
 
-* [上百种预训练中文词向量](https://github.com/Embedding/Chinese-Word-Vectors) ⭐ 12,254 | 🐛 61 | 🌐 Python | 📅 2023-10-30
+* [上百种预训练中文词向量](https://github.com/Embedding/Chinese-Word-Vectors) ⭐ 12,251 | 🐛 61 | 🌐 Python | 📅 2023-10-30
 
-* [中华新华字典数据库](https://github.com/pwxcoo/chinese-xinhua) ⭐ 11,810 | 🐛 39 | 🌐 Python | 📅 2023-12-26 包括歇后语，成语，词语，汉字。
+* [中华新华字典数据库](https://github.com/pwxcoo/chinese-xinhua) ⭐ 11,855 | 🐛 39 | 🌐 Python | 📅 2023-12-26 包括歇后语，成语，词语，汉字。
 
-* [中文预训练BERT with Whole Word Masking](https://github.com/ymcui/Chinese-BERT-wwm) ⭐ 10,231 | 🐛 0 | 🌐 Python | 📅 2026-04-19
+* [中文预训练BERT with Whole Word Masking](https://github.com/ymcui/Chinese-BERT-wwm) ⭐ 10,224 | 🐛 0 | 🌐 Python | 📅 2026-04-19
 
-* [大规模中文自然语言处理语料](https://github.com/brightmart/nlp_chinese_corpus) ⭐ 9,940 | 🐛 23 | 📅 2026-02-06 维基百科(wiki2019zh),新闻语料(news2016zh),百科问答(baike2018qa)
+* [大规模中文自然语言处理语料](https://github.com/brightmart/nlp_chinese_corpus) ⭐ 9,950 | 🐛 23 | 📅 2026-02-06 维基百科(wiki2019zh),新闻语料(news2016zh),百科问答(baike2018qa)
 
-* [中文GPT2训练代码](https://github.com/Morizeyao/GPT2-Chinese) ⭐ 7,594 | 🐛 108 | 🌐 Python | 📅 2024-04-25 可以写诗，新闻，小说，或是训练通用语言模型。
+* [中文GPT2训练代码](https://github.com/Morizeyao/GPT2-Chinese) ⭐ 7,589 | 🐛 108 | 🌐 Python | 📅 2024-04-25 可以写诗，新闻，小说，或是训练通用语言模型。
 
-* [ChineseNlpCorpus](https://github.com/SophonPlus/ChineseNlpCorpus) ⭐ 6,624 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2019-01-29 情感/观点/评论 倾向性分析，中文命名实体识别，推荐系统
+* [ChineseNlpCorpus](https://github.com/SophonPlus/ChineseNlpCorpus) ⭐ 6,632 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2019-01-29 情感/观点/评论 倾向性分析，中文命名实体识别，推荐系统
 
-* [大规模1.4亿中文知识图谱开源下载](https://github.com/ownthink/KnowledgeGraphData) ⭐ 5,227 | 🐛 27 | 🌐 Python | 📅 2026-11-10
+* [大规模1.4亿中文知识图谱开源下载](https://github.com/ownthink/KnowledgeGraphData) ⭐ 5,236 | 🐛 27 | 🌐 Python | 📅 2026-11-10
 
-* [Synonyms:中文近义词工具包](https://github.com/huyingxi/Synonyms/) ⭐ 5,107 | 🐛 32 | 🌐 Python | 📅 2026-02-01 基于维基百科中文和word2vec训练的近义词库，封装为python包文件。
+* [Synonyms:中文近义词工具包](https://github.com/huyingxi/Synonyms/) ⭐ 5,112 | 🐛 32 | 🌐 Python | 📅 2026-02-01 基于维基百科中文和word2vec训练的近义词库，封装为python包文件。
 
-* [农业知识图谱](https://github.com/qq547276542/Agriculture_KnowledgeGraph) ⭐ 4,408 | 🐛 63 | 🌐 Python | 📅 2025-02-11 农业领域的信息检索，命名实体识别，关系抽取，分类树构建，数据挖掘
+* [农业知识图谱](https://github.com/qq547276542/Agriculture_KnowledgeGraph) ⭐ 4,417 | 🐛 63 | 🌐 Python | 📅 2025-02-11 农业领域的信息检索，命名实体识别，关系抽取，分类树构建，数据挖掘
 
-* [中文人名语料库](https://github.com/wainshine/Chinese-Names-Corpus) ⭐ 4,358 | 🐛 7 | 📅 2025-11-09 中文姓名,姓氏,名字,称呼,日本人名,翻译人名,英文人名。
+* [中文人名语料库](https://github.com/wainshine/Chinese-Names-Corpus) ⭐ 4,354 | 🐛 7 | 📅 2025-11-09 中文姓名,姓氏,名字,称呼,日本人名,翻译人名,英文人名。
 
-* [中文公开聊天语料库](https://github.com/codemayq/chaotbot_corpus_Chinese) ⭐ 4,216 | 🐛 2 | 🌐 Python | 📅 2024-04-23
+* [中文公开聊天语料库](https://github.com/codemayq/chaotbot_corpus_Chinese) ⭐ 4,218 | 🐛 2 | 🌐 Python | 📅 2024-04-23
 
-* [基于不同语料、不同模型（比如BERT、GPT）的中文预训练模型](https://github.com/dbiir/UER-py) ⭐ 3,118 | 🐛 137 | 🌐 Python | 📅 2024-05-09 中文预训练模型框架，支持不同语料、编码器、目标任务的预训练模型（from RUC and Tencent）
+* [基于不同语料、不同模型（比如BERT、GPT）的中文预训练模型](https://github.com/dbiir/UER-py) ⭐ 3,112 | 🐛 137 | 🌐 Python | 📅 2024-05-09 中文预训练模型框架，支持不同语料、编码器、目标任务的预训练模型（from RUC and Tencent）
 
-* [中文敏感词词库](https://github.com/observerss/textfilter) ⭐ 2,107 | 🐛 13 | 🌐 Python | 📅 2021-08-20 敏感词过滤的几种实现+某1w词敏感词库
+* [中文敏感词词库](https://github.com/observerss/textfilter) ⭐ 2,106 | 🐛 13 | 🌐 Python | 📅 2021-08-20 敏感词过滤的几种实现+某1w词敏感词库
 
 * [用于训练中英文对话系统的语料库](https://github.com/candlewill/Dialog_Corpus) ⭐ 2,057 | 🐛 2 | 🌐 Python | 📅 2020-09-23 Datasets for Training Chatbot System
 
-* [中文语言理解测评基准ChineseGLUE](https://github.com/chineseGLUE/chineseGLUE) ⭐ 1,784 | 🐛 22 | 🌐 Python | 📅 2023-02-18 包括代表性的数据集、基准(预训练)模型、语料库、排行榜。
+* [中文语言理解测评基准ChineseGLUE](https://github.com/chineseGLUE/chineseGLUE) ⭐ 1,785 | 🐛 22 | 🌐 Python | 📅 2023-02-18 包括代表性的数据集、基准(预训练)模型、语料库、排行榜。
 
 * [公司名、机构名语料库](https://github.com/wainshine/Company-Names-Corpus) ⭐ 1,295 | 🐛 3 | 📅 2024-03-27 公司简称,缩写,品牌词,企业名。
 
-* [保险行业语料库](https://github.com/Samurais/insuranceqa-corpus-zh) ⭐ 1,072 | 🐛 10 | 🌐 Python | 📅 2025-05-26   \[[52nlp介绍Blog](http://www.52nlp.cn/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%BF%9D%E9%99%A9%E8%A1%8C%E4%B8%9A%E9%97%AE%E7%AD%94%E5%BC%80%E6%94%BE%E6%95%B0%E6%8D%AE%E9%9B%86)] OpenData in insurance area for Machine Learning Tasks
+* [保险行业语料库](https://github.com/Samurais/insuranceqa-corpus-zh) ⭐ 1,073 | 🐛 10 | 🌐 Python | 📅 2025-05-26   \[[52nlp介绍Blog](http://www.52nlp.cn/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%BF%9D%E9%99%A9%E8%A1%8C%E4%B8%9A%E9%97%AE%E7%AD%94%E5%BC%80%E6%94%BE%E6%95%B0%E6%8D%AE%E9%9B%86)] OpenData in insurance area for Machine Learning Tasks
 
-* [OpenCLaP](https://github.com/thunlp/OpenCLaP) ⭐ 980 | 🐛 4 | 📅 2020-03-18 多领域开源中文预训练语言模型仓库 (from Tsinghua)
+* [OpenCLaP](https://github.com/thunlp/OpenCLaP) ⭐ 978 | 🐛 4 | 📅 2020-03-18 多领域开源中文预训练语言模型仓库 (from Tsinghua)
 
-* [开放中文知识图谱的schema](https://github.com/cnschema/cnschema) ⭐ 837 | 🐛 14 | 🌐 Python | 📅 2022-12-14
+* [开放中文知识图谱的schema](https://github.com/cnschema/cnschema) ⭐ 838 | 🐛 14 | 🌐 Python | 📅 2022-12-14
 
-* [漢語拆字字典](https://github.com/kfcd/chaizi) ⭐ 831 | 🐛 2 | 📅 2023-01-08
+* [漢語拆字字典](https://github.com/kfcd/chaizi) ⭐ 830 | 🐛 2 | 📅 2023-01-08
 
 * [中文突发事件语料库](https://github.com/shijiebei2009/CEC-Corpus) ⭐ 720 | 🐛 2 | 📅 2019-09-26 Chinese Emergency Corpus
 
@@ -239,7 +239,7 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 * [FinancialDatasets](https://github.com/smoothnlp/FinancialDatasets) ⭐ 508 | 🐛 2 | 📅 2019-09-03 SmoothNLP 金融文本数据集(公开) Public Financial Datasets for NLP Researches Only
 
-* [Chinese-Literature-NER-RE-Dataset](https://github.com/lancopku/Chinese-Literature-NER-RE-Dataset) ⭐ 425 | 🐛 7 | 📅 2018-05-14 A Discourse-Level Named Entity Recognition and Relation Extraction Dataset for Chinese Literature Text
+* [Chinese-Literature-NER-RE-Dataset](https://github.com/lancopku/Chinese-Literature-NER-RE-Dataset) ⭐ 424 | 🐛 7 | 📅 2018-05-14 A Discourse-Level Named Entity Recognition and Relation Extraction Dataset for Chinese Literature Text
 
 * [中文word2vec模型](https://github.com/to-shimo/chinese-word2vec) ⭐ 402 | 🐛 8 | 📅 2016-10-25
 
@@ -249,11 +249,11 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 * [中国股市公告信息爬取](https://github.com/startprogress/China_stock_announcement) ⭐ 217 | 🐛 1 | 🌐 Python | 📅 2020-05-24 通过python脚本从巨潮网络的服务器获取中国股市（sz,sh）的公告(上市公司和监管机构)
 
-* [中文简称词库](https://github.com/zhangyics/Chinese-abbreviation-dataset) ⭐ 199 | 🐛 0 | 📅 2021-07-17 A corpus of Chinese abbreviation, including negative full forms.
+* [中文简称词库](https://github.com/zhangyics/Chinese-abbreviation-dataset) ⭐ 198 | 🐛 0 | 📅 2021-07-17 A corpus of Chinese abbreviation, including negative full forms.
 
 * [ChineseTextualInference](https://github.com/liuhuanyong/ChineseTextualInference) ⭐ 175 | 🐛 4 | 🌐 Python | 📅 2018-12-15 中文文本推断项目,包括88万文本蕴含中文文本蕴含数据集的翻译与构建,基于深度学习的文本蕴含判定模型构建.
 
-* [People's Daily & Children's Fairy Tale](https://github.com/ymcui/Chinese-Cloze-RC) ⭐ 173 | 🐛 0 | 📅 2019-03-26 PD\&CFT: A Chinese Reading Comprehension Dataset
+* [People's Daily & Children's Fairy Tale](https://github.com/ymcui/Chinese-Cloze-RC) ⭐ 172 | 🐛 0 | 📅 2019-03-26 PD\&CFT: A Chinese Reading Comprehension Dataset
 
 * [UDChinese](https://github.com/UniversalDependencies/UD_Chinese) ⭐ 98 | 🐛 9 | 📅 2026-11-10 (for training spaCy POS)
 
@@ -368,15 +368,15 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 ## Learning Materials 学习资料
 
-* [中文Deep Learning Book](https://github.com/exacity/deeplearningbook-chinese) ⭐ 38,126 | 🐛 69 | 🌐 TeX | 📅 2019-12-03
+* [中文Deep Learning Book](https://github.com/exacity/deeplearningbook-chinese) ⭐ 38,239 | 🐛 69 | 🌐 TeX | 📅 2019-12-03
 
-* \[Course materials for Georgia Tech CS 4650 and 7650, "Natural Language"] (<https://github.com/jacobeisenstein/gt-nlp-class> ⭐ 5,085 | 🐛 2 | 🌐 TeX | 📅 2023-01-31)
+* \[Course materials for Georgia Tech CS 4650 and 7650, "Natural Language"] (<https://github.com/jacobeisenstein/gt-nlp-class> ⭐ 5,087 | 🐛 2 | 🌐 TeX | 📅 2023-01-31)
 
-* [nlp\_tasks](https://github.com/Kyubyong/nlp_tasks) ⭐ 3,011 | 🐛 0 | 📅 2018-09-20 Natural Language Processing Tasks and Selected References
+* [nlp\_tasks](https://github.com/Kyubyong/nlp_tasks) ⭐ 3,012 | 🐛 0 | 📅 2018-09-20 Natural Language Processing Tasks and Selected References
 
 * [NLP研究入门之道](https://github.com/zibuyu/research_tao) ⭐ 2,082 | 🐛 0 | 📅 2019-11-26 from清华刘知远老师
 
-* [文本处理实践课资料](https://github.com/Roshanson/TextInfoExp) ⭐ 1,730 | 🐛 8 | 🌐 Python | 📅 2022-07-18 文本处理实践课资料，包含文本特征提取（TF-IDF），文本分类，文本聚类，word2vec训练词向量及同义词词林中文词语相似度计算、文档自动摘要，信息抽取，情感分析与观点挖掘等实验。
+* [文本处理实践课资料](https://github.com/Roshanson/TextInfoExp) ⭐ 1,727 | 🐛 8 | 🌐 Python | 📅 2022-07-18 文本处理实践课资料，包含文本特征提取（TF-IDF），文本分类，文本聚类，word2vec训练词向量及同义词词林中文词语相似度计算、文档自动摘要，信息抽取，情感分析与观点挖掘等实验。
 
 * [Stanford CS224n Natural Language Processing with Deep Learning 2017](http://web.stanford.edu/class/cs224n/syllabus.html)
 
@@ -392,4 +392,4 @@ A curated list of resources for NLP (Natural Language Processing) for Chinese
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
